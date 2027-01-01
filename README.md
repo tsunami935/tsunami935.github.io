@@ -88,7 +88,7 @@ using signed distance functions (SDF) for primitive shapes.
 I also used bump and normal mapping to
 model sine waves on a surface.
 
-<iframe width="560" height="315" src="https://youtube.com/shorts/hi5A-0Pt7zw?feature=share" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://youtube.com/embed/hi5A-0Pt7zw" allowfullscreen></iframe>
 
 [Source code](https://github.com/tsunami935/raymarcher)
 
