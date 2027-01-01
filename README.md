@@ -75,8 +75,24 @@ A demo made using the Boston Dynamics Spot Choreography SDK where Spot does the 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/UZwksoiLYLI?si=vsc337RNSr96m1Ed" allowfullscreen></iframe>
 
+---
+
 ## Coursework and Personal Projects
 <!-- Graphics -->
+### Graphics: Raymarcher with Phong Shading
+Skills: Python, OpenGL, GLSL, Shaders
+
+For my final project in Graphics,
+I created a raymarcher with Phong shading in OpenGL 
+using signed distance functions (SDF) for primitive shapes.
+I also used bump and normal mapping to
+model sine waves on a surface.
+
+<iframe width="560" height="315" src="https://youtube.com/shorts/hi5A-0Pt7zw?feature=share" allowfullscreen></iframe>
+
+[Source code](https://github.com/tsunami935/raymarcher)
+
+---
 
 <!-- NLP -->
 ### Natural Language Processing: Sarcasm Detection
@@ -88,6 +104,8 @@ with and without word embeddings,
 for the task of sarcasm detection in newspaper headlines.
 
 [Source code](https://github.com/tsunami935/nlp-sarcasm-detection)
+
+---
 
 <!-- Bean Bot -->
 ### Discord Music Bot: Bean Bot
